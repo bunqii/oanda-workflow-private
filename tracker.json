@@ -7187,12 +7187,12 @@
     "GitHub": {
       "1": {
         "first_candle": "2002-05-06T20:59:00.000000000Z",
-        "last_candle": "2026-12-04T21:59:00.000000000Z",
-        "total_rows": 7517102,
-        "chunks_count": 296,
+        "last_candle": "2026-12-07T08:53:00.000000000Z",
+        "total_rows": 7517745,
+        "chunks_count": 297,
         "format": "parquet",
         "platform": "GitHub",
-        "last_updated": "2026-12-06T07:02:46.718883+00:00"
+        "last_updated": "2026-12-07T08:54:36.122113+00:00"
       },
       "D": {
         "first_candle": "2002-05-06T21:00:00.000000000Z",
@@ -7201,36 +7201,36 @@
         "chunks_count": 3,
         "format": "parquet",
         "platform": "GitHub",
-        "last_updated": "2026-12-06T07:02:45.655087+00:00"
+        "last_updated": "2026-12-07T08:53:50.872379+00:00"
       }
     },
     "HuggingFace": {
       "1": {
         "first_candle": "2002-05-06T20:59:00.000000000Z",
-        "last_candle": "2026-12-04T21:59:00.000000000Z",
-        "total_rows": 7517102,
-        "chunks_count": 296,
+        "last_candle": "2026-12-07T08:53:00.000000000Z",
+        "total_rows": 7517745,
+        "chunks_count": 297,
         "format": "parquet",
         "platform": "HuggingFace",
-        "last_updated": "2026-12-06T07:02:46.719069+00:00"
+        "last_updated": "2026-12-07T08:54:37.030968+00:00"
       },
       "5": {
         "first_candle": "2002-05-06T20:55:00.000000000Z",
-        "last_candle": "2026-12-04T21:55:00.000000000Z",
-        "total_rows": 1602528,
-        "chunks_count": 296,
+        "last_candle": "2026-12-07T08:45:00.000000000Z",
+        "total_rows": 1602658,
+        "chunks_count": 297,
         "format": "parquet",
         "platform": "HuggingFace",
-        "last_updated": "2026-12-06T07:02:45.775423+00:00"
+        "last_updated": "2026-12-07T08:54:28.804714+00:00"
       },
       "60": {
         "first_candle": "2002-05-06T20:00:00.000000000Z",
-        "last_candle": "2026-12-04T21:00:00.000000000Z",
-        "total_rows": 139322,
-        "chunks_count": 296,
+        "last_candle": "2026-12-07T07:00:00.000000000Z",
+        "total_rows": 139332,
+        "chunks_count": 297,
         "format": "parquet",
         "platform": "HuggingFace",
-        "last_updated": "2026-12-06T07:02:45.719661+00:00"
+        "last_updated": "2026-12-07T08:53:56.410880+00:00"
       },
       "D": {
         "first_candle": "2002-05-06T21:00:00.000000000Z",
@@ -7239,16 +7239,16 @@
         "chunks_count": 3,
         "format": "parquet",
         "platform": "HuggingFace",
-        "last_updated": "2026-12-06T07:02:45.655260+00:00"
+        "last_updated": "2026-12-07T08:53:50.872539+00:00"
       },
       "5S": {
         "first_candle": "2002-05-06T20:59:55.000000000Z",
-        "last_candle": "2026-12-04T21:59:00.000000000Z",
-        "total_rows": 57188831,
-        "chunks_count": 1283,
+        "last_candle": "2026-12-07T08:54:30.000000000Z",
+        "total_rows": 57193774,
+        "chunks_count": 1285,
         "format": "parquet",
         "platform": "HuggingFace",
-        "last_updated": "2026-12-06T07:02:46.780077+00:00"
+        "last_updated": "2026-12-07T08:54:41.795701+00:00"
       }
     }
   },
